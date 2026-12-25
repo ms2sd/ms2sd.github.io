@@ -1,0 +1,2 @@
+# ads.txt for khafeef-site.
+google.com, pub-7405322453525001, DIRECT, f08c47fec0942fa0
