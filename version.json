@@ -1,10 +1,10 @@
 {
-  "v": "20261225-14",
-  "version": "1.2.7",
-  "versionCode": 9,
+  "v": "20261225-15",
+  "version": "1.2.8",
+  "versionCode": 10,
   "url": "https://ms2sd.github.io/",
   "notes": {
-    "ar": "التطبيق بقى ملف واحد يشتغل على كل الأجهزة، 64 بت و32 بت، وحجمه 24 ميجا.",
-    "en": "One APK for every Android phone and tablet, 32-bit included, at 24 MB."
+    "ar": "شاشة المكرر وأكبر الملفات بقوا بيطلبو الإذن صح، والفحص بقى أسرع وأصدق.",
+    "en": "The duplicates and biggest-files screens now ask for access properly, and the scan is faster and honest."
   }
 }
