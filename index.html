@@ -9,7 +9,7 @@
 <title>Khafeef: an Android app that frees up space on your phone</title>
 <meta name="description" content="Khafeef keeps the WhatsApp statuses you want, makes photos and videos smaller, saves media from a link and clears cache, all on your phone.">
 <meta name="theme-color" content="#0A0C13">
-<link rel="icon" href="icon%20(3).png?v=20261227-01">
+<link rel="icon" href="icon%20(3).png?v=20261227-02">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -137,10 +137,12 @@
   .sticky{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;display:none;align-items:center;justify-content:center;gap:10px;padding:15px 20px;border-radius:16px;background:linear-gradient(120deg,var(--accent),#7A6BFF);color:#fff;font-weight:700;font-size:15.5px;box-shadow:0 16px 36px rgba(91,108,255,.45);transform:translateY(140%);transition:transform .25s ease}
   .sticky.show{transform:translateY(0)}
   @media (max-width:900px){.sticky{display:flex}}
+  .news{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+  .news li{position:relative;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--muted);font-size:14.5px;line-height:1.55}
 </style>
 <script>
 (function(){
-  var DEPLOY = '20261227-01';
+  var DEPLOY = '20261227-02';
   var isPage = /\/($|index\.html$)/.test(location.pathname);
   var alreadyChecked = /[?&]v=/.test(location.search);
   if (!isPage || alreadyChecked) return;
@@ -165,7 +167,7 @@
 
 <div class="top">
   <div class="wrap top-in">
-    <a class="mark" href="#top"><img src="icon%20(3).png?v=20261227-01" alt="Khafeef"><span>Khafeef</span></a>
+    <a class="mark" href="#top"><img src="icon%20(3).png?v=20261227-02" alt="Khafeef"><span>Khafeef</span></a>
     <nav>
       <a href="#screens" data-i18n="navShots">Screens</a>
       <a href="#features" data-i18n="navFeatures">Features</a>
@@ -182,7 +184,7 @@
       <h1 data-i18n-html="h1">Make some room on your phone</h1>
       <p class="lede" data-i18n="lede">Keep the WhatsApp statuses you want, make photos and videos smaller before you send them, and clear the cache that is quietly filling your storage.</p>
       <div class="cta-row">
-        <a class="cta" href="khafeef-site/khafeef-v132.apk?v=20261227-01" type="application/vnd.android.package-archive">
+        <a class="cta" href="https://github.com/ms2sd/khafeef/releases/download/v1.3.3/khafeef-1.3.3.apk" type="application/vnd.android.package-archive">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v10"/><path d="M8 11l4 4 4-4"/><path d="M5 19h14"/></svg>
           <span><span data-i18n="cta">Download</span><small data-i18n="ctaSmall">Android, 24 MB, free</small></span>
         </a>
@@ -192,7 +194,7 @@
     </div>
     <div class="hero-art">
       <div class="appmark">
-        <img src="icon%20(3).png?v=20261227-01" alt="Khafeef app icon">
+        <img src="icon%20(3).png?v=20261227-02" alt="Khafeef app icon">
         <b>Khafeef</b>
       </div>
     </div>
@@ -207,19 +209,19 @@
     </div>
     <div class="gallery-wrap">
       <div class="gallery">
-        <figure class="shot-en"><img src="s1-en-real.png?v=20261227-01" alt="Home"><figcaption data-i18n="cap1">Home</figcaption></figure>
-        <figure class="shot-en"><img src="s2-en-real.png?v=20261227-01" alt="Statuses"><figcaption data-i18n="cap2">Statuses</figcaption></figure>
-        <figure class="shot-en"><img src="s3-en-real.png?v=20261227-01" alt="Compress"><figcaption data-i18n="cap3">Compress</figcaption></figure>
-        <figure class="shot-en"><img src="s4-en-real.png?v=20261227-01" alt="Settings"><figcaption data-i18n="cap4">Settings</figcaption></figure>
-        <figure class="shot-en"><img src="s5-en-real.png?v=20261227-01" alt="Clean up"><figcaption data-i18n="cap5">Clean up</figcaption></figure>
-        <figure class="shot-en"><img src="s6-en-real.png?v=20261227-01" alt="Save from a link"><figcaption data-i18n="cap6">Save from a link</figcaption></figure>
+        <figure class="shot-en"><img src="s1-en-real.png?v=20261227-02" alt="Home"><figcaption data-i18n="cap1">Home</figcaption></figure>
+        <figure class="shot-en"><img src="s2-en-real.png?v=20261227-02" alt="Statuses"><figcaption data-i18n="cap2">Statuses</figcaption></figure>
+        <figure class="shot-en"><img src="s3-en-real.png?v=20261227-02" alt="Compress"><figcaption data-i18n="cap3">Compress</figcaption></figure>
+        <figure class="shot-en"><img src="s4-en-real.png?v=20261227-02" alt="Settings"><figcaption data-i18n="cap4">Settings</figcaption></figure>
+        <figure class="shot-en"><img src="s5-en-real.png?v=20261227-02" alt="Clean up"><figcaption data-i18n="cap5">Clean up</figcaption></figure>
+        <figure class="shot-en"><img src="s6-en-real.png?v=20261227-02" alt="Save from a link"><figcaption data-i18n="cap6">Save from a link</figcaption></figure>
 
-        <figure class="shot-ar"><img src="s1%20(3).png?v=20261227-01" alt="الرئيسية"><figcaption data-i18n="cap1">Home</figcaption></figure>
-        <figure class="shot-ar"><img src="s2%20(3).png?v=20261227-01" alt="الحالات"><figcaption data-i18n="cap2">Statuses</figcaption></figure>
-        <figure class="shot-ar"><img src="s3%20(3).png?v=20261227-01" alt="الضغط"><figcaption data-i18n="cap3">Compress</figcaption></figure>
-        <figure class="shot-ar"><img src="s4-ar%20(2).png?v=20261227-01" alt="الإعدادات"><figcaption data-i18n="cap4">Settings</figcaption></figure>
-        <figure class="shot-ar"><img src="s5-ar.png?v=20261227-01" alt="تنضيف المساحة"><figcaption data-i18n="cap5">Clean up</figcaption></figure>
-        <figure class="shot-ar"><img src="s6-ar%20(2).png?v=20261227-01" alt="تنزيل من لينك"><figcaption data-i18n="cap6">Save from a link</figcaption></figure>
+        <figure class="shot-ar"><img src="s1%20(3).png?v=20261227-02" alt="الرئيسية"><figcaption data-i18n="cap1">Home</figcaption></figure>
+        <figure class="shot-ar"><img src="s2%20(3).png?v=20261227-02" alt="الحالات"><figcaption data-i18n="cap2">Statuses</figcaption></figure>
+        <figure class="shot-ar"><img src="s3%20(3).png?v=20261227-02" alt="الضغط"><figcaption data-i18n="cap3">Compress</figcaption></figure>
+        <figure class="shot-ar"><img src="s4-ar%20(2).png?v=20261227-02" alt="الإعدادات"><figcaption data-i18n="cap4">Settings</figcaption></figure>
+        <figure class="shot-ar"><img src="s5-ar.png?v=20261227-02" alt="تنضيف المساحة"><figcaption data-i18n="cap5">Clean up</figcaption></figure>
+        <figure class="shot-ar"><img src="s6-ar%20(2).png?v=20261227-02" alt="تنزيل من لينك"><figcaption data-i18n="cap6">Save from a link</figcaption></figure>
       </div>
     </div>
   </div>
@@ -266,6 +268,21 @@
   </div>
 </section>
 
+<section class="block" id="new">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 data-i18n="newTitle">What is new in 1.3.3</h2>
+      <p data-i18n="newSub">Four things you asked for.</p>
+    </div>
+    <ul class="news">
+      <li data-i18n="n1">Chat import reads a chat exported from an Arabic phone. Before this it read nothing and showed an empty chat.</li>
+      <li data-i18n="n2">When an import finds no messages, it shows the first lines of the file so the reason is visible.</li>
+      <li data-i18n="n3">Chats are in Settings, and each chat has its own settings: its picture, what it keeps, and clearing what was stored.</li>
+      <li data-i18n="n4">Compress has a quality stepper you drive yourself, and no WhatsApp limit in the wording.</li>
+    </ul>
+  </div>
+</section>
+
 <section class="block" id="install">
   <div class="wrap">
     <div class="sec-head">
@@ -292,7 +309,7 @@
 
 <div id="end" aria-hidden="true"></div>
 
-<a class="sticky" id="sticky" href="khafeef-site/khafeef-v132.apk?v=20261227-01" type="application/vnd.android.package-archive">
+<a class="sticky" id="sticky" href="https://github.com/ms2sd/khafeef/releases/download/v1.3.3/khafeef-1.3.3.apk" type="application/vnd.android.package-archive">
   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v10"/><path d="M8 11l4 4 4-4"/><path d="M5 19h14"/></svg>
   <span data-i18n="cta">Download</span>
 </a>
@@ -308,6 +325,12 @@
       h1: 'Make some room on your phone',
       lede: 'Keep the WhatsApp statuses you want, make photos and videos smaller before you send them, and clear the cache that is quietly filling your storage.',
       cta: 'Download', ctaSmall: 'Android, 24 MB, free', ctaMeta: 'No sign-up. Android 7 and up.',
+      newTitle: 'What is new in 1.3.3',
+      newSub: 'Four things you asked for.',
+      n1: 'Chat import reads a chat exported from an Arabic phone. Before this it read nothing and showed an empty chat.',
+      n2: 'When an import finds no messages, it shows the first lines of the file so the reason is visible.',
+      n3: 'Chats are in Settings, and each chat has its own settings: its picture, what it keeps, and clearing what was stored.',
+      n4: 'Compress has a quality stepper you drive yourself, and no WhatsApp limit in the wording.',
       shotsTitle: 'Six screens',
       shotsSub: 'Everything is one tap from the home screen.',
       cap1: 'Home', cap2: 'Statuses', cap3: 'Compress', cap4: 'Settings', cap5: 'Clean up', cap6: 'Save from a link',
@@ -338,6 +361,12 @@
       h1: 'فضّي شوية مساحة على موبايلك',
       lede: 'احفظ حالات واتساب اللي عايزها، صغّر الصور والفيديوهات قبل ما تبعتها، وفضّي الكاش اللي بيملا مساحتك من غير ما تحس.',
       cta: 'نزّل', ctaSmall: 'أندرويد، ٢٤ ميجا، مجاني', ctaMeta: 'من غير تسجيل. أندرويد ٧ وأحدث.',
+      newTitle: 'الجديد في ١.٣.٣',
+      newSub: 'أربع حاجات طلبتها.',
+      n1: 'استيراد الشات بقى بيقرا الشات اللي اتصدّر من موبايل عربي. قبل كده مكانش بيقرا حاجة وكان بيعرض شات فاضي.',
+      n2: 'لو الاستيراد ملقاش رسايل، بقى بيوريك أول سطور الملف عشان تعرف السبب.',
+      n3: 'الشاتات بقت في الإعدادات، وكل شات ليه إعداداته: صورته، واللي بيتحفظ منه، ومسح اللي اتخزن.',
+      n4: 'الضغط بقى فيه درجة جودة تختارها بنفسك، ومفيش كلام عن حد واتساب.',
       shotsTitle: 'ست شاشات',
       shotsSub: 'كل حاجة على بعد ضغطة من الشاشة الرئيسية.',
       cap1: 'الرئيسية', cap2: 'الحالات', cap3: 'الضغط', cap4: 'الإعدادات', cap5: 'تنضيف المساحة', cap6: 'تنزيل من لينك',
