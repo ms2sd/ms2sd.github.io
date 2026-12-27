@@ -9,7 +9,7 @@
 <title>Khafeef: an Android app that frees up space on your phone</title>
 <meta name="description" content="Khafeef keeps the WhatsApp statuses you want, makes photos and videos smaller, saves media from a link and clears cache, all on your phone.">
 <meta name="theme-color" content="#000000">
-<link rel="icon" href="icon-feather.png?v=20261227-08">
+<link rel="icon" href="icon-feather.png?v=20261227-09">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -47,7 +47,7 @@
   /* ---------- hero ---------- */
   .hero{position:relative;padding:64px 0 56px;overflow:hidden}
   .hero::before{
-    content:"";position:absolute;inset:-260px 50% auto 50%;width:1200px;height:700px;transform:translateX(-50%);
+    content:"";position:absolute;top:-260px;left:50%;margin-left:-600px;width:1200px;height:700px;
     background:radial-gradient(closest-side,rgba(139,92,246,.30),rgba(168,85,247,.10) 55%,transparent 75%);
     pointer-events:none;z-index:0;
   }
@@ -157,7 +157,7 @@
 </style>
 <script>
 (function(){
-  var DEPLOY = '20261227-08';
+  var DEPLOY = '20261227-09';
   var isPage = /\/($|index\.html$)/.test(location.pathname);
   var alreadyChecked = /[?&]v=/.test(location.search);
   if (!isPage || alreadyChecked) return;
@@ -182,7 +182,7 @@
 
 <div class="top">
   <div class="wrap top-in">
-    <a class="mark" href="#top"><img src="icon-feather.png?v=20261227-08" alt="Khafeef"><span>Khafeef</span></a>
+    <a class="mark" href="#top"><img src="icon-feather.png?v=20261227-09" alt="Khafeef"><span>Khafeef</span></a>
     <nav>
       <a href="#features" data-i18n="navFeatures">Features</a>
       <a href="#install" data-i18n="navInstall">Install</a>
@@ -198,7 +198,7 @@
       <h1 data-i18n-html="h1">Make some room on your phone</h1>
       <p class="lede" data-i18n="lede">Keep the WhatsApp statuses you want, make photos and videos smaller before you send them, and clear the cache that is quietly filling your storage.</p>
       <div class="cta-row">
-        <a class="cta" href="https://ms2sd.github.io/khafeef-site/khafeef-v133.apk?v=20261227-08" type="application/vnd.android.package-archive">
+        <a class="cta" href="https://ms2sd.github.io/khafeef-site/khafeef-v133.apk?v=20261227-09" type="application/vnd.android.package-archive">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v10"/><path d="M8 11l4 4 4-4"/><path d="M5 19h14"/></svg>
           <span><span data-i18n="cta">Download</span><small data-i18n="ctaSmall">Android, 24 MB, free</small></span>
         </a>
@@ -208,7 +208,7 @@
     </div>
     <div class="hero-art">
       <div class="appmark">
-        <img src="icon-feather.png?v=20261227-08" alt="Khafeef app icon">
+        <img src="icon-feather.png?v=20261227-09" alt="Khafeef app icon">
         <b>Khafeef</b>
       </div>
     </div>
@@ -299,7 +299,7 @@
 
 <div id="end" aria-hidden="true"></div>
 
-<a class="sticky" id="sticky" href="https://ms2sd.github.io/khafeef-site/khafeef-v133.apk?v=20261227-08" type="application/vnd.android.package-archive">
+<a class="sticky" id="sticky" href="https://ms2sd.github.io/khafeef-site/khafeef-v133.apk?v=20261227-09" type="application/vnd.android.package-archive">
   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v10"/><path d="M8 11l4 4 4-4"/><path d="M5 19h14"/></svg>
   <span data-i18n="cta">Download</span>
 </a>
