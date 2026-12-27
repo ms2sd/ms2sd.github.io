@@ -1,11 +1,11 @@
 {
-  "v": "20261227-11",
-  "version": "1.3.5",
-  "versionCode": 16,
+  "v": "20261227-12",
+  "version": "1.3.6",
+  "versionCode": 17,
   "url": "https://ms2sd.github.io/",
   "notes": {
-    "ar": "الشات بقى بيعرض الميديا: الصور بتتفتح على الشاشة كلها، والاستيكر شكله استيكر، والرسالة الصوتية بتتشغل بطولها، والفيديو بيتشغل جوه الشات. والحالات بقت بتتفتح على الشاشة كلها، وفيه تاب جديد للحفظ.",
-    "en": "Chats show their media now: pictures open full screen, stickers look like stickers, voice notes play with their length, and videos play inside the chat. Statuses open in a full screen viewer, and there is a new Saved tab."
+    "ar": "شاشة بداية بشعار خفيف، وتاب «اللي حفظته» للشاتات اللي استوردتها، وشات الجروبات بألوان لكل واحد، ورسايل جديدة بتظهر من الإشعارات مع صورها وفيديوهاتها، والوقت 12 ساعة، وأول تشغيل بيفتح فاتح وعربي.",
+    "en": "A splash with the Khafeef feather, a Saved tab for the chats you imported, group chats with a colour per person, new messages and their media showing up from notifications, 12 hour times, and a first launch that opens light and in Arabic."
   },
-  "apk": "khafeef-v135.apk"
+  "apk": "khafeef-v136.apk"
 }
