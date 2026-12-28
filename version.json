@@ -1,11 +1,11 @@
 {
-  "v": "20261227-12",
-  "version": "1.3.6",
-  "versionCode": 17,
+  "v": "20261228-01",
+  "version": "1.3.7",
+  "versionCode": 18,
   "url": "https://ms2sd.github.io/",
   "notes": {
-    "ar": "شاشة بداية بشعار خفيف، وتاب «اللي حفظته» للشاتات اللي استوردتها، وشات الجروبات بألوان لكل واحد، ورسايل جديدة بتظهر من الإشعارات مع صورها وفيديوهاتها، والوقت 12 ساعة، وأول تشغيل بيفتح فاتح وعربي.",
-    "en": "A splash with the Khafeef feather, a Saved tab for the chats you imported, group chats with a colour per person, new messages and their media showing up from notifications, 12 hour times, and a first launch that opens light and in Arabic."
+    "ar": "شكل جديد للتطبيق كله: أسود غامق فيه إضاءة بنفسجي ودايرة بنفسجي على كارت المساحة، ونسخة فاتحة بنفس الأشكال. شريط تابات جديد بخط بين التابات وشرطة بنفسجي تحت المفتوح، والإعدادات فيها فاتح وغامق وزي الموبايل. وكل حاجة من النسخة اللي فاتت شغالة زي ما هي.",
+    "en": "A new look for the whole app: near-black with a purple glow and a purple ring on the storage card, plus a light version of the same shapes. A new bottom bar with a line between tabs and a purple mark under the open one, and Settings now offers Light, Dark and Follow phone. Everything from the last version still works."
   },
-  "apk": "khafeef-v136.apk"
+  "apk": "khafeef-v137.apk"
 }
