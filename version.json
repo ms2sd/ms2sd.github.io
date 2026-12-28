@@ -1,11 +1,11 @@
 {
-  "v": "20261228-01",
-  "version": "1.3.7",
-  "versionCode": 18,
+  "v": "20261228-02",
+  "version": "1.3.8",
+  "versionCode": 19,
   "url": "https://ms2sd.github.io/",
   "notes": {
-    "ar": "شكل جديد للتطبيق كله: أسود غامق فيه إضاءة بنفسجي ودايرة بنفسجي على كارت المساحة، ونسخة فاتحة بنفس الأشكال. شريط تابات جديد بخط بين التابات وشرطة بنفسجي تحت المفتوح، والإعدادات فيها فاتح وغامق وزي الموبايل. وكل حاجة من النسخة اللي فاتت شغالة زي ما هي.",
-    "en": "A new look for the whole app: near-black with a purple glow and a purple ring on the storage card, plus a light version of the same shapes. A new bottom bar with a line between tabs and a purple mark under the open one, and Settings now offers Light, Dark and Follow phone. Everything from the last version still works."
+    "ar": "تلات تابات بس: الحالات، ضغط، تنظيف، والتطبيق بيفتح على الحالات. الإعدادات بقت زرار فوق في كل شاشة، وفيه أدوات إضافية جواها للتحميل والشاتات والرسائل الحية وأكبر الملفات. شاشة التنظيف بقت تاب: رقم واحد للمساحة اللي ممكن تتوفر وزرار واحد. مفيش إعلان ملء الشاشة قبل الحفظ. وإصلاحات في الوسائط على أندرويد ١٣، واستيراد الشات، والمكرر، وتحويل الفيديو لـ MP3.",
+    "en": "Three tabs only: statuses, compress, clean, and the app opens on statuses. Settings is a button at the top of every screen, with the downloader, chats, live messages and biggest files inside it as More tools. Cleaning is now its own tab: one number for what can be freed and one button. No full screen ad before a save. Plus fixes for media on Android 13, chat import, duplicates and video to MP3."
   },
-  "apk": "khafeef-v137.apk"
+  "apk": "khafeef-v138.apk"
 }
